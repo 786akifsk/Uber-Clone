@@ -1,0 +1,33 @@
+# Java compiled files
+*.class
+
+# Gradle generated files
+**/build/
+.gradle/
+
+# Maven generated files
+**/target/
+
+# Node generated files
+**/node_modules/
+**/dist/
+
+# Local Maven repository accidentally copied into project
+UberProject-EntityService/com/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
